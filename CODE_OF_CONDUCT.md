@@ -58,10 +58,12 @@ representative at an online or offline event.
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
-[INSERT CONTACT METHOD].
-All complaints will be reviewed and investigated promptly and fairly.
+Report conduct concerns privately to a repository administrator through GitHub.
+If private contact is unavailable, use GitHub's reporting tools. Do not post
+personal or sensitive information in a public issue.
+
+Reports will be reviewed fairly, with attention to the privacy and safety of
+everyone involved.
 
 All community leaders are obligated to respect the privacy and security of the
 reporter of any incident.

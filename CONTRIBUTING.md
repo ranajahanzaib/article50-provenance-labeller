@@ -1,46 +1,34 @@
-## Contributing
+# Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Contributions are welcome. Open an issue to discuss substantial changes, then submit a pull request with a focused description and relevant verification results.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Development setup
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+Install Rust, Node.js 22 or later, pnpm 10 or later, and Git. Then run:
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
+```sh
+git clone https://github.com/ranajahanzaib/article50-provenance-labeller.git
+cd article50-provenance-labeller
+make setup
+```
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+Create a feature branch, make the change, and run the checks that apply:
 
-   ```bash
-   git checkout -b feature-name
-   ```
+```sh
+make format
+make test
+make lint
+make build
+```
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
+The web app uses a checked-in pnpm lockfile. Rust workspace dependencies are locked in `Cargo.lock`; use `--locked` for reproducible builds.
 
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
+## Pull requests
 
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
+- Keep each change focused and describe user-visible effects.
+- Add or update automated tests for behavior changes.
+- Update documentation when commands, configuration, or supported workflows change.
+- Never include signing keys, credentials, private media, or generated build output.
+- Include the commands you ran and note any checks that could not run.
 
-6. **Push Changes**: Push your changes to your fork:
-
-   ```bash
-   git push origin feature-name
-   ```
-
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Use the pull request template to link related issues and summarize verification.
