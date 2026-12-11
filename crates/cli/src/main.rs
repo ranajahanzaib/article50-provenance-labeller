@@ -185,7 +185,8 @@ fn main() -> Result<()> {
             }
             let reader = Reader::default().with_file(&output).map_err(|err| {
                 let _ = fs::remove_file(&output);
-                anyhow::Error::new(err).context("Signed output could not be reopened for verification")
+                anyhow::Error::new(err)
+                    .context("Signed output could not be reopened for verification")
             })?;
             println!("Signed and reopened with C2PA SDK.");
             print_validation(reader.validation_state());
