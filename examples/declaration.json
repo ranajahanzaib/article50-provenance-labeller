@@ -1,0 +1,9 @@
+{
+  "classification": "AI_GENERATED",
+  "role": "DEPLOYER",
+  "realistic_deepfake": true,
+  "artistic_context": false,
+  "required_label_prepared": true,
+  "machine_marking_available": false,
+  "generator_market_entry": null
+}
